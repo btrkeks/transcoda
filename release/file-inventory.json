@@ -1,6 +1,6 @@
 {
   "file_count_excluding_inventory": 523,
-  "source_payload_bytes_excluding_inventory": 29150424,
+  "source_payload_bytes_excluding_inventory": 29150320,
   "files": [
     {
       "path": ".gitignore",
@@ -29,8 +29,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9749,
-      "sha256": "8efbdeefbcff250ee80121f36c6e9e209ff7aab892d74a0e83dce3360b1ea959"
+      "bytes": 9645,
+      "sha256": "195bf08770af5b82ca532d513f79f5cb3f0836f09a6d46eda344f5dde36208aa"
     },
     {
       "path": "config/artifacts.json",

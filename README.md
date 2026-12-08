@@ -31,8 +31,6 @@ See the [model card](docs/model-card.md) for intended use and limitations.
 
 ## Quickstart
 
-Want to try it without local setup? Transcoda also powers [Clef (playclef.com)](https://playclef.com).
-
 ### Install
 
 Requires Python 3.12, [uv](https://docs.astral.sh/uv/), Rust, CMake, a C++ compiler,
