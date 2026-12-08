@@ -1,6 +1,6 @@
 {
   "file_count_excluding_inventory": 523,
-  "source_payload_bytes_excluding_inventory": 29132417,
+  "source_payload_bytes_excluding_inventory": 29151400,
   "files": [
     {
       "path": ".gitignore",
@@ -95,12 +95,12 @@
     {
       "path": "docs/figures/figures.json",
       "bytes": 3957,
-      "sha256": "917cea273280f8ebb1ab0cf40f95b6d805d0028fb489db865ff8c7eb3b2b245a"
+      "sha256": "5524412cb684cb3557facf6c4d82d22bd3956f4ff43626bf54f4e9037b1609da"
     },
     {
       "path": "docs/figures/qualitative.png",
-      "bytes": 283630,
-      "sha256": "8ac21bd74e104acbd4951ea0bc0dea78c7ed49445d3df35f7893cea203e11e1f"
+      "bytes": 305730,
+      "sha256": "6900639a19594f31912093a201890128c04cd27d7ff14403f915d48787b3ef99"
     },
     {
       "path": "docs/figures/src/README.md",
@@ -144,8 +144,8 @@
     },
     {
       "path": "docs/figures/src/assets/liszt-p26-systems4-5-transcoda.png",
-      "bytes": 77087,
-      "sha256": "b880e551c742a430816f213a10abcda4e22a109c6ac729f70a5645f9d6b5eb72"
+      "bytes": 73970,
+      "sha256": "3211e82ae0d42ae2215202cdd447da8938c92082c6d310ab1f8a61ebdb5e264e"
     },
     {
       "path": "docs/figures/src/assets/liszt-p26-thumb.png",
