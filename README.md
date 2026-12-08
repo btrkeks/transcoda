@@ -8,6 +8,8 @@
 [![Code license: AGPL-3.0](https://img.shields.io/badge/code-AGPL--3.0-blue)](LICENSE)
 [![Weights license: CC BY-NC 4.0](https://img.shields.io/badge/weights-CC%20BY--NC%204.0-lightgrey)](NOTICE.md)
 
+Presenting at **NeurIPS 2026 (Atlanta)**: Hall C1 #A224, Fri Dec 11, 4:30-7:30 PM.
+
 <p align="center">
   <img src="docs/figures/teaser.png" width="100%" alt="Left: the first bars of a public-domain IMSLP scan of Liszt's Hungarian Rhapsody No. 2 and the first lines of Transcoda's **kern output. Right: bar chart of mean OMR-NED, lower is better. Synthetic test: SMT++ 94.97, Legato 18.61, Transcoda beam 1.56, Transcoda with constrained decoding 1.25. IMSLP-Real: SMT++ 97.41, Legato 53.20, Transcoda beam 28.50, Transcoda with constrained decoding 22.59.">
 </p>
@@ -28,6 +30,8 @@ Paper results in OMR-NED (%, lower is better) with 95% document-cluster bootstra
 See the [model card](docs/model-card.md) for intended use and limitations.
 
 ## Quickstart
+
+Want to try it without local setup? Transcoda also powers [Clef (playclef.com)](https://playclef.com).
 
 ### Install
 
